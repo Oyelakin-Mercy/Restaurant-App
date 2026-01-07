@@ -1,0 +1,32 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+}
+
+li, .login, .signup{
+  cursor: pointer;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+  
+.nav-links{
+    padding: 17px 20px;
+}
+.logo {
+    cursor: pointer;
+}
+
+.menu-icon {
+    display: none;
+}
+
+ .signup{
+    background-color: #6b729e;
+    color: white;
+ }
